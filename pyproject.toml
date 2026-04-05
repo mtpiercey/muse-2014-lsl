@@ -1,0 +1,18 @@
+[project]
+name = "muse-2014-lsl"
+version = "0.1.0"
+description = "Lab Streaming Layer (LSL) integration for Muse 2014 (MU-01) EEG headbands from Interaxon Inc."
+authors = [{name = "Matthew Piercey"}]
+license = "MIT"
+license-files = ["LICENSE.txt"]
+keywords = ["muse", "muse headband", "muse 2014", "mu-01", "eeg", "brainwave sensing", "lsl", "lab streaming layer"]
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "mne-lsl>=1.13.1",
+    "numpy>=2.4.3",
+    "matplotlib>=3.10.8",
+]
+
+[project.urls]
+Repository = "https://github.com/mtpiercey/muse-2014-lsl"

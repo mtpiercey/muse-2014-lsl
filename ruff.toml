@@ -1,0 +1,6 @@
+[lint]
+select = ["E", "F", "W"]
+ignore = ["W191", "E501"]
+
+[format]
+indent-style = "tab"
